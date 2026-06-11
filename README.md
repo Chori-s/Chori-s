@@ -10,6 +10,6 @@ En el próximo curso quiero hacer una especialización en **Inteligencia Artific
 
 Encuéntrame aquí:
 - [Portfolio](https://chori-s.github.io)
-- [LinkedIn]([https://www.linkedin.com/in/iv%C3%A1n-li%C3%B1%C3%A1n-vega-279796408/](https://www.linkedin.com/in/iv%C3%A1n-li%C3%B1%C3%A1n-vega-279796408/))
+- [LinkedIn]([https://www.linkedin.com/in/iv%C3%A1n-li%C3%B1%C3%A1n-vega-279796408/])
 
 >  Benalmádena, Málaga · Disponible para remoto
